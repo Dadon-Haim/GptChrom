@@ -1,0 +1,89 @@
+body{
+    direction: rtl;
+    unicode-bidi: plaintext;
+}
+
+h1,h2,h3{
+    text-decoration: underline;
+    font-weight: bold;
+    margin:26px 0px;
+    padding-top: 15px;
+    border-top: 1px dotted aquamarine;
+}
+
+article[data-turn="assistant"]{
+    margin-top: 50px;
+    margin-bottom: 50px;
+}
+
+article[data-turn="user"] {
+    background-color: #f4faff;
+    border-bottom: 1px solid;
+    border-top: 1px solid;
+}
+
+
+code{
+    background-color: white;
+    color:blue;
+    direction: ltr;
+    unicode-bidi: plaintext;
+    text-align: left;
+    display: inline-block;
+    cursor: pointer;
+}
+
+h1 code , h2 code , h3 code{
+    text-decoration: underline;
+    font-weight: bold;
+    background-color: white;
+    color:rgb(11, 11, 12);
+    direction: ltr;
+    unicode-bidi: plaintext;
+    text-align: left;
+    font-size: large;
+}
+
+h3{
+    text-align: center;
+}
+
+.haimContainer{
+    width: 1000px;
+    height: 500px;
+    position: absolute;
+    top:10px;
+    left:10px;
+    background-color: aquamarine;
+    display: none;
+    flex-direction: row-reverse;
+}
+.haimContainer button{
+    border: 1px solid black;
+    width: 5%;
+    height: 50px;
+}
+
+
+.haimContainer ul{
+    border: 1px solid black;
+    width:94%;
+    height: 94%;
+    overflow: scroll;
+}
+.haimContainer li{
+    cursor: pointer;
+}
+
+
+table{
+    border: 1px dotted rgb(211, 211, 211);
+    padding: 10px;
+}
+th{
+    text-align: center;
+    border: 0px solid !important;
+}
+td{
+    text-align: center;
+}
