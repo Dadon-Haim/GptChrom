@@ -2,7 +2,9 @@ body{
     direction: rtl;
     unicode-bidi: plaintext;
 }
-
+button ,a , strong , code{
+    cursor: pointer;
+}
 h1,h2,h3{
     text-decoration: underline;
     font-weight: bold;
@@ -20,7 +22,14 @@ article[data-turn="user"] {
     background-color: #f4faff;
     border-bottom: 1px solid;
     border-top: 1px solid;
+    height: 200px;
+    overflow-y: scroll;
+    overflow-x: hidden;
 }
+
+article[data-turn="user"] >div {
+    padding: 3px;
+}   
 
 
 code{
@@ -30,7 +39,6 @@ code{
     unicode-bidi: plaintext;
     text-align: left;
     display: inline-block;
-    cursor: pointer;
 }
 
 h1 code , h2 code , h3 code{
@@ -48,32 +56,8 @@ h3{
     text-align: center;
 }
 
-.haimContainer{
-    width: 1000px;
-    height: 500px;
-    position: absolute;
-    top:10px;
-    left:10px;
-    background-color: aquamarine;
-    display: none;
-    flex-direction: row-reverse;
-}
-.haimContainer button{
-    border: 1px solid black;
-    width: 5%;
-    height: 50px;
-}
 
 
-.haimContainer ul{
-    border: 1px solid black;
-    width:94%;
-    height: 94%;
-    overflow: scroll;
-}
-.haimContainer li{
-    cursor: pointer;
-}
 
 
 table{
@@ -86,4 +70,91 @@ th{
 }
 td{
     text-align: center;
+}
+
+.haim-btn_indexList,
+.haim-btn_settings{
+    position: absolute;
+    width: 80px;
+    height: 25px;
+    top:3px;
+    left:25%;
+    border: 1px solid;
+    border-radius: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.haim-btn_indexList{    left:40%}
+
+.haim-btn_settings:hover,
+.haim-btn_indexList:hover
+{background-color: antiquewhite;}
+
+.haim-pannel_indexList,
+.haim-pannel_settings{
+    position: absolute;
+    background-color: white;
+    border: 1px solid;
+    border-radius: 10px;
+    width: 99vw;
+    height: 99vw;
+    top:100px;
+    padding: 10px;
+    overflow: scroll;
+}
+
+*[data-show="false"]{
+    display: none;
+}
+*[data-show="true"]{
+    display: block;
+}
+*[data-active="true"]{
+    background-color: antiquewhite;
+}
+
+.haim-li{
+    cursor: pointer;
+    margin:10px;
+    padding:10px;
+    border-bottom: 1px solid;
+}
+
+.haim-li_header{
+    color: blue;
+    font-weight: 900;
+    text-decoration: underline;
+    
+}
+
+.bg-token-sidebar-surface-primary {
+    background-color: #ffffff !important;
+
+}
+
+
+.p-4 {
+  overflow-x: auto;        /* מאפשר גלילה רק בציר X */
+  overflow-y: hidden;      /* מסתיר גלילה אנכית */
+  white-space: nowrap;     /* שומר שהתוכן ישאר בשורה אחת */
+  scrollbar-width: thin;   /* לדפדפן Firefox */
+}
+
+/* Chrome / Edge / Opera */
+.p-4::-webkit-scrollbar {
+  height: 4px;             /* גובה פס הגלילה — משפיע רק על X */
+}
+
+.p-4::-webkit-scrollbar-track {
+  background: transparent; /* מסלול שקוף */
+}
+
+.p-4::-webkit-scrollbar-thumb {
+  background: #666;         /* צבע פס הגלילה */
+  border-radius: 4px;
+}
+
+.p-4::-webkit-scrollbar-thumb:hover {
+  background: #999;
 }
