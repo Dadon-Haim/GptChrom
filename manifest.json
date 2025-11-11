@@ -1,17 +1,14 @@
 {
   "manifest_version": 3,
-  "name": "ChatGPT RTL",
+  "name": "HaimDadonChrome",
   "description": "Force RTL layout on ChatGPT while keeping code blocks LTR.",
   "version": "1.0.0",
   "icons": {},
   "content_scripts": [
     {
-      "matches": [
-        "https://chat.openai.com/*",
-        "https://chatgpt.com/*"
-      ],
-      "js": ["content.js"],
-      "css": ["styles.css"],
+      "matches": ["<all_urls>"],
+      "js": ["dist/content.js"],
+      "css": ["styles.css","src/GPT/styles.css","src/Global/styles.css"],
       "run_at": "document_start"
     }
   ]
